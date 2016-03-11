@@ -1,5 +1,15 @@
 Welcome to the CMPUT664_Project wiki!
 
+# Motivation
+
+ - expertise => Bug triage is hand-wavy motivation (Ali's paper).
+ - are ASTs useful?
+ - statistical power argument; use last 16 projects; confidence intervals --> skewed events
+ - **Compare type coverage against file coverage** => Are ASTs worthwhile: do you need ASTs to do this?
+ - Type DNA per author
+ - Ignore `java.*` packages
+ - Libraries that the project uses.
+
 ## Who is working on what? Who are the experts?
 
 Take project, figure out {creation,use,modification} of classes, output
