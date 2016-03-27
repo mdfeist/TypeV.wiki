@@ -1,4 +1,4 @@
-'''
+```
 #PROJECT_START
 #PROJECT_NAME | addDeclaration/
 #COMMIT_START
@@ -59,4 +59,4 @@ AST DIFF: NEW FILE
 #STATS_END
 #COMMIT_END
 #PROJECT_END
-'''
+```
